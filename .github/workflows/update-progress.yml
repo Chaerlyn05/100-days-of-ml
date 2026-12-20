@@ -1,0 +1,76 @@
+name: Update 100 Days Progress Badge
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "PROGRESS.md"
+      - "README.md"
+      - ".github/workflows/update-progress.yml"
+  schedule:
+    # Daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Count done days and update README badge
+        run: |
+          python - <<'EOF'
+          import re
+          from pathlib import Path
+
+          progress_text = Path("PROGRESS.md").read_text(encoding="utf-8")
+          done_count = 0
+          for line in progress_text.splitlines():
+              if line.strip().startswith("|") and "| Day " in line:
+                  cols = [c.strip().lower() for c in line.strip().strip("|").split("|")]
+                  if len(cols) >= 5 and cols[4] == "done":
+                      done_count += 1
+
+          done_count = min(done_count, 100)
+          color = "06b6d4" if done_count > 0 else "7c3aed"
+          badge = f"![Progress](https://img.shields.io/badge/Progress-{done_count}%2F100-{color}?style=flat-square&labelColor=0d1117)"
+
+          readme_path = Path("README.md")
+          readme_text = readme_path.read_text(encoding="utf-8")
+          pattern = re.compile(r"<!-- PROGRESS:START -->.*?<!-- PROGRESS:END -->", re.DOTALL)
+          replacement = f"<!-- PROGRESS:START -->\n{badge}\n<!-- PROGRESS:END -->"
+          new_readme, count = pattern.subn(replacement, readme_text)
+          if count == 0:
+              raise SystemExit("PROGRESS markers not found in README.md")
+
+          if new_readme != readme_text:
+              readme_path.write_text(new_readme, encoding="utf-8")
+              print(f"Updated badge to {done_count}/100")
+          else:
+              print(f"Badge already up to date ({done_count}/100)")
+          EOF
+
+      - name: Commit updated README if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: update 100-days-of-ml progress badge"
+            git push
+          else
+            echo "No changes to commit."
+          fi
