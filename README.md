@@ -22,6 +22,9 @@ Catatan perjalanan 100 hari belajar **AI & Machine Learning** dari nol (`learnin
 | **4. LLM & RAG** | 066–085 | Prompt engineering, API integration, embeddings, vector store, RAG sederhana |
 | **5. Deployment & Capstone** | 086–100 | FastAPI, Docker, dokumentasi, dan proyek akhir sederhana |
 
+## Setup
+Panduan instalasi Python, virtual environment (`.venv`), dan Jupyter Lab di Windows/PowerShell tersedia di [SETUP.md](SETUP.md).
+
 ## Progress
 Lihat log lengkap di [PROGRESS.md](PROGRESS.md). Badge di atas diperbarui otomatis oleh GitHub Actions setiap kali ada push ke `main` dan terjadwal harian.
 
