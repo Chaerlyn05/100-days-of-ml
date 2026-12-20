@@ -1,21 +1,32 @@
-# Day 003 — List, tuple, dict, set, dan list comprehension
+# Day 003 — NumPy (Array, Indexing, Broadcasting)
 
+- **Estimasi waktu:** ~1 jam
 - **Date:** `<!-- TODO: YYYY-MM-DD -->`
-- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` saat selesai)*
+- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` hanya setelah selesai)*
 
 ## Goal
-- List, tuple, dict, set, dan list comprehension
+Mengenal operasi numerik dasar dengan NumPy array sebagai fondasi komputasi ML.
 
-## What I Learned / Yang Dipelajari
-- TODO: catat konsep utama yang dipahami hari ini.
+## Yang Dipelajari (Checklist)
+- [ ] Buat array 1D dan 2D (`np.array`, `np.zeros`, `np.arange`, `np.linspace`)
+- [ ] Periksa atribut `shape`, `dtype`, dan `ndim`
+- [ ] Latihan indexing, slicing, dan boolean masking
+- [ ] Latihan operasi vektorisasi & agregasi (`sum`, `mean`, `std`, parameter `axis`)
+- [ ] Coba contoh sederhana broadcasting antar array berbeda shape
 
-## Code / Notebook
-- TODO: simpan file latihan (`.py` atau `.ipynb`) di folder ini dan cantumkan link-nya.
+## Sumber Belajar
+- Dokumentasi NumPy quickstart
 
-## Results / Hasil
-- TODO: tulis output singkat, metrik, atau hasil eksperimen.
+## Target Hasil
+- Notebook operasi array (mis. `day-003.ipynb`)
 
-## Reflection / Refleksi
-- **Yang berjalan lancar:** TODO
-- **Kendala / error:** TODO
-- **Rencana besok:** TODO
+## Hasil
+<!-- TODO: isi hasil nyata, output singkat, atau temuan setelah selesai mengerjakan -->
+
+## Refleksi
+- **Yang berjalan lancar:** <!-- TODO -->
+- **Kendala / error:** <!-- TODO -->
+- **Pertanyaan / rencana berikutnya:** <!-- TODO -->
+
+---
+Kembali ke [PROGRESS.md](../PROGRESS.md) · [README utama](../README.md)

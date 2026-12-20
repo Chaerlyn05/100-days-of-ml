@@ -1,21 +1,31 @@
-# Day 005 — Membaca & menulis file teks serta JSON
+# Day 005 — Visualisasi dengan Matplotlib + EDA Pertama
 
+- **Estimasi waktu:** ~1 jam
 - **Date:** `<!-- TODO: YYYY-MM-DD -->`
-- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` saat selesai)*
+- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` hanya setelah selesai)*
 
 ## Goal
-- Membaca & menulis file teks serta JSON
+Membuat 3–4 grafik informatif dengan Matplotlib dan melakukan Exploratory Data Analysis (EDA) pertama.
 
-## What I Learned / Yang Dipelajari
-- TODO: catat konsep utama yang dipahami hari ini.
+## Yang Dipelajari (Checklist)
+- [ ] Siapkan dataset kecil (mis. dataset publik ringan atau data buatan sendiri)
+- [ ] Buat minimal 3–4 grafik berbeda (mis. histogram, bar chart, scatter plot, line/box plot)
+- [ ] Tambahkan judul, label sumbu, legend, dan ukuran figure yang rapi
+- [ ] Tulis 2–3 observasi sederhana berdasarkan pola yang terlihat di grafik
 
-## Code / Notebook
-- TODO: simpan file latihan (`.py` atau `.ipynb`) di folder ini dan cantumkan link-nya.
+## Sumber Belajar
+- Kaggle Learn Data Visualization
 
-## Results / Hasil
-- TODO: tulis output singkat, metrik, atau hasil eksperimen.
+## Target Hasil
+- Notebook EDA dengan 3–4 grafik (mis. `day-005.ipynb`)
 
-## Reflection / Refleksi
-- **Yang berjalan lancar:** TODO
-- **Kendala / error:** TODO
-- **Rencana besok:** TODO
+## Hasil
+<!-- TODO: isi hasil nyata, output singkat, atau temuan setelah selesai mengerjakan -->
+
+## Refleksi
+- **Yang berjalan lancar:** <!-- TODO -->
+- **Kendala / error:** <!-- TODO -->
+- **Pertanyaan / rencana berikutnya:** <!-- TODO -->
+
+---
+Kembali ke [PROGRESS.md](../PROGRESS.md) · [README utama](../README.md)

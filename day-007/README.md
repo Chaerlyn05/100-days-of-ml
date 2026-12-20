@@ -1,21 +1,32 @@
-# Day 007 — Pengenalan Pandas: Series, DataFrame, dan mini-review minggu 1
+# Day 007 — Metrik Evaluasi & Review Minggu 1
 
+- **Estimasi waktu:** ~1 jam
 - **Date:** `<!-- TODO: YYYY-MM-DD -->`
-- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` saat selesai)*
+- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` hanya setelah selesai)*
 
 ## Goal
-- Pengenalan Pandas: Series, DataFrame, dan mini-review minggu 1
+Memahami accuracy, precision, recall, serta membuat ringkasan jujur dari pembelajaran minggu pertama.
 
-## What I Learned / Yang Dipelajari
-- TODO: catat konsep utama yang dipahami hari ini.
+## Yang Dipelajari (Checklist)
+- [ ] Pelajari konsep confusion matrix (TP, TN, FP, FN)
+- [ ] Hitung `accuracy_score`, `precision_score`, dan `recall_score` dengan `scikit-learn`
+- [ ] Pahami kapan `accuracy` saja bisa menyesatkan (mis. data tidak seimbang)
+- [ ] Tulis ringkasan minggu 1: apa yang sudah paham dan apa yang masih perlu diulang
 
-## Code / Notebook
-- TODO: simpan file latihan (`.py` atau `.ipynb`) di folder ini dan cantumkan link-nya.
+## Sumber Belajar
+- StatQuest
+- Dokumentasi scikit-learn
 
-## Results / Hasil
-- TODO: tulis output singkat, metrik, atau hasil eksperimen.
+## Target Hasil
+- Ringkasan minggu 1 (di `day-007/README.md` atau notebook `day-007.ipynb`)
 
-## Reflection / Refleksi
-- **Yang berjalan lancar:** TODO
-- **Kendala / error:** TODO
-- **Rencana besok:** TODO
+## Hasil
+<!-- TODO: isi hasil nyata, output singkat, atau temuan setelah selesai mengerjakan -->
+
+## Refleksi
+- **Yang berjalan lancar:** <!-- TODO -->
+- **Kendala / error:** <!-- TODO -->
+- **Pertanyaan / rencana berikutnya:** <!-- TODO -->
+
+---
+Kembali ke [PROGRESS.md](../PROGRESS.md) · [README utama](../README.md)

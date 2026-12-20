@@ -1,21 +1,34 @@
-# Day 001 — Setup Python, venv, Git, dan Jupyter Notebook
+# Day 001 — Setup Python + Jupyter, Sintaks Dasar
 
+- **Estimasi waktu:** ~1 jam
 - **Date:** `<!-- TODO: YYYY-MM-DD -->`
-- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` saat selesai)*
+- **Status:** `planned` *(ubah ke `done` di `PROGRESS.md` hanya setelah selesai)*
+
+> Panduan setup lengkap Windows/PowerShell: [SETUP.md](../SETUP.md).
 
 ## Goal
-- Setup Python, venv, Git, dan Jupyter Notebook
+Menyiapkan lingkungan lokal Python + Jupyter Lab dan melatih sintaks dasar Python (variabel, loop, fungsi).
 
-## What I Learned / Yang Dipelajari
-- TODO: catat konsep utama yang dipahami hari ini.
+## Yang Dipelajari (Checklist)
+- [ ] Pastikan Python dan `.venv` aktif (lihat [SETUP.md](../SETUP.md))
+- [ ] Jalankan Jupyter Lab dan buka `day-001.ipynb`
+- [ ] Latihan variabel, tipe data dasar (`int`, `float`, `str`, `bool`), dan `f-string`
+- [ ] Latihan `if/elif/else` serta loop `for` dan `while`
+- [ ] Tulis 2–3 fungsi sederhana dengan parameter dan `return`
 
-## Code / Notebook
-- TODO: simpan file latihan (`.py` atau `.ipynb`) di folder ini dan cantumkan link-nya.
+## Sumber Belajar
+- Kaggle Learn Python
 
-## Results / Hasil
-- TODO: tulis output singkat, metrik, atau hasil eksperimen.
+## Target Hasil
+- Notebook latihan dasar (`day-001/day-001.ipynb`)
 
-## Reflection / Refleksi
-- **Yang berjalan lancar:** TODO
-- **Kendala / error:** TODO
-- **Rencana besok:** TODO
+## Hasil
+<!-- TODO: isi hasil nyata, output singkat, atau temuan setelah selesai mengerjakan -->
+
+## Refleksi
+- **Yang berjalan lancar:** <!-- TODO -->
+- **Kendala / error:** <!-- TODO -->
+- **Pertanyaan / rencana berikutnya:** <!-- TODO -->
+
+---
+Kembali ke [PROGRESS.md](../PROGRESS.md) · [README utama](../README.md)
